@@ -1,0 +1,8 @@
+{
+  "name": "Aura Minimalism",
+  "description": "A refined, minimalist dashboard for focused mornings featuring persistent task tracking, local weather, and immersive high-res backgrounds.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
